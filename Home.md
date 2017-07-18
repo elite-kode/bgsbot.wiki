@@ -23,3 +23,13 @@ Coming Soon<sup>TM</sup>
 The commands that the bot has currently are:
 1. `@BGSBot factionstatus get <faction name in lower case>`
 2. `@BGSBot systemstatus get <system name in lower case>`
+
+To create BGS Reports you need to monitor factions and systems. A faction or a system can be monitored as primary or not. Primary factions would be having detailed data while non primary ones would be having concise ones in a compact format. Only primary monitored systems is currently available in BGS reports.
+
+To monitor a faction, command using:
+1. `@BGSBot monitorfactions add <factionname>
+2. `@BGSBot monitorfactions addprimary <factionname>
+
+To monitor a system, command using:
+1. `@BGSBot monitorsystems add <systemname>
+2. `@BGSBot monitorsystems addprimary <systemname>
