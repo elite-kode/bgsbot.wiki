@@ -33,3 +33,6 @@ To monitor a faction, command using:
 To monitor a system, command using:
 1. `@BGSBot monitorsystems add <systemname>
 2. `@BGSBot monitorsystems addprimary <systemname>
+
+To generate a report type:
+`@BGSBot bgsreport get`
